@@ -53,7 +53,7 @@ const EBAY_VERIFICATION_TOKEN = "yarddog-ebay-token-homie-22-2005";
 app.get("/ebay/deletion", (req, res) => {
   const challengeCode = req.query.challenge_code;
   if (!challengeCode) return res.status(400).json({ error: "Missing challenge_code" });
-  const endpoint = `${req.protocol}://${req.get("host")}/ebay/deletion`;
+  const endpoint = "https://yarddog-api.onrender.com/ebay/deletion";
   const hash = createHash("sha256")
     .update(challengeCode + EBAY_VERIFICATION_TOKEN + endpoint)
     .digest("hex");
