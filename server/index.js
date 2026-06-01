@@ -48,7 +48,7 @@ const PLATFORM_HANDLERS = {
 app.get("/api/health", (_, res) => res.json({ ok: true, name: "YARD DOG API", platforms: Object.keys(PLATFORM_HANDLERS) }));
 
 // ─── eBay marketplace deletion notification ───────────────────────────────────
-const EBAY_VERIFICATION_TOKEN = "yarddog-ebay-token-2026";
+const EBAY_VERIFICATION_TOKEN = "yarddog-ebay-token-homie-22-2005";
 
 app.get("/ebay/deletion", (req, res) => {
   const challengeCode = req.query.challenge_code;
